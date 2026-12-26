@@ -2,7 +2,7 @@
 
 # Umaru 
 
-**A multipurpose Discord bot for partnership management, moderation, server security, and community tools.**
+**A multipurpose Discord bot for partnership management, moderation, ticket, server security, and community tools.**
 
 [![Add to Discord](https://img.shields.io/badge/Add%20to-Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://top.gg/bot/1490160677468241981)
 [![Support Server](https://img.shields.io/badge/Support-Server-gold?style=for-the-badge&logo=discord&logoColor=black)](https://discord.gg/KEC8Ddav4g)
@@ -15,7 +15,7 @@
 
 ## About
 
-Umaru is a verified, all-in-one Discord bot developed solo and trusted by 300+ servers and 125,000+ users, with 202 prefix commands and 47 slash commands. It started as a partnership and moderation bot and has grown into a full toolkit for running and protecting a server.
+Umaru is a verified, all-in-one Discord bot developed solo and trusted by 300+ servers and 125,000+ users, with 202 commands. It started as a partnership and moderation bot and has grown into a full toolkit for running and protecting a server.
 
 > **Note:** This repository is a landing page only. The bot's source code is private.
 
