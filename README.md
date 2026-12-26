@@ -1,6 +1,6 @@
 <div align="center">
 
-# Umaru
+# Umaru 
 
 **A multipurpose Discord bot for partnership management, moderation, server security, and community tools.**
 
@@ -15,7 +15,7 @@
 
 ## About
 
-Umaru is a verified, all-in-one Discord bot developed solo and trusted by 245+ servers and 65,000+ users, with 84 prefix commands and 47 slash commands. It started as a partnership and moderation bot and has grown into a full toolkit for running and protecting a server.
+Umaru is a verified, all-in-one Discord bot developed solo and trusted by 300+ servers and 125,000+ users, with 202 prefix commands and 47 slash commands. It started as a partnership and moderation bot and has grown into a full toolkit for running and protecting a server.
 
 > **Note:** This repository is a landing page only. The bot's source code is private.
 
